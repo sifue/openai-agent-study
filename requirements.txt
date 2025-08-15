@@ -1,0 +1,16 @@
+# OpenAI Agent SDK
+openai-agents==0.2.7
+
+# Web scraping and HTTP requests
+requests==2.32.4
+beautifulsoup4==4.13.4
+soupsieve==2.7
+
+# Type hints support
+typing-extensions==4.14.1
+
+# Additional dependencies for better compatibility
+certifi>=2023.0.0
+charset-normalizer>=3.0.0
+idna>=3.0.0
+urllib3>=2.0.0
